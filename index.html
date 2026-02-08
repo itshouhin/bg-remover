@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>AI Background Remover</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <main class="app">
+
+    <h1>AI Background Remover</h1>
+    <p class="subtitle">Remove image backgrounds instantly</p>
+
+    <!-- Upload Area -->
+    <div class="upload-box" id="uploadBox">
+
+      <input type="file" id="imageInput" hidden accept="image/*">
+
+      <div class="upload-content">
+        <span class="icon">📁</span>
+        <p>Drag & drop or click to upload</p>
+        <small>PNG, JPG up to 10MB</small>
+      </div>
+
+      <img id="previewImage" />
+    </div>
+
+    <!-- Action -->
+    <button id="removeBtn">
+      Remove Background
+    </button>
+
+    <!-- Loader -->
+    <div class="loader" id="loader"></div>
+
+    <!-- Result -->
+    <div class="result hidden" id="result">
+      <h3>Result</h3>
+      <img id="outputImage" />
+
+      <a id="downloadBtn" download="no-bg.png">
+        Download
+      </a>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
